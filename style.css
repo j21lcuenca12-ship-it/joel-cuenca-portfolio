@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: white;
+  background: #03172b;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  background: linear-gradient(135deg, #02111f, #053b63, #0b6fa4);
+}
+
+.wave {
+  position: absolute;
+  width: 900px;
+  height: 180px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, rgba(170, 230, 255, 0.7), transparent);
+  filter: blur(18px);
+  animation: moveWave 8s infinite ease-in-out alternate;
+}
+
+.wave1 {
+  right: -100px;
+  bottom: 150px;
+  transform: rotate(-20deg);
+}
+
+.wave2 {
+  left: -100px;
+  bottom: 40px;
+  transform: rotate(8deg);
+  animation-delay: 2s;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#9eeaff 1px, transparent 1px);
+  background-size: 80px 80px, 120px 120px;
+  animation: starsMove 18s linear infinite;
+  opacity: 0.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 0;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #c7efff;
+}
+
+.folders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 60px;
+}
+
+.folder {
+  padding: 30px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 25px rgba(89, 203, 255, 0.15);
+  animation: float 4s ease-in-out infinite;
+}
+
+.folder:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 0 35px rgba(120, 220, 255, 0.6);
+}
+
+.folder span {
+  font-size: 45px;
+}
+
+.folder h2 {
+  margin-top: 15px;
+  font-size: 24px;
+}
+
+.folder p {
+  margin-top: 10px;
+  color: #d6f5ff;
+  font-size: 15px;
+}
+
+@keyframes moveWave {
+  from {
+    transform: translateX(0) rotate(-15deg);
+  }
+  to {
+    transform: translateX(-120px) translateY(-40px) rotate(-8deg);
+  }
+}
+
+@keyframes starsMove {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 300px 300px, -200px 200px;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

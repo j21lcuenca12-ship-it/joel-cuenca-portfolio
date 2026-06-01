@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Joel Cuenca</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="background">
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="stars"></div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Joel Cuenca</h1>
+      <p>Portafolio profesional | Marketing | Administración | Datos</p>
+    </section>
+
+    <section class="folders">
+      <div class="folder" onclick="openProject('python')">
+        <span>📁</span>
+        <h2>Python</h2>
+        <p>Análisis de datos y automatización</p>
+      </div>
+
+      <div class="folder" onclick="openProject('powerbi')">
+        <span>📁</span>
+        <h2>Power BI</h2>
+        <p>Dashboards e indicadores</p>
+      </div>
+
+      <div class="folder" onclick="openProject('marketing')">
+        <span>📁</span>
+        <h2>Marketing</h2>
+        <p>Campañas, investigación y estrategia</p>
+      </div>
+
+      <div class="folder" onclick="openProject('tesis')">
+        <span>📁</span>
+        <h2>Tesis</h2>
+        <p>VisualPlus Intelligence</p>
+      </div>
+
+      <div class="folder" onclick="openProject('cv')">
+        <span>📄</span>
+        <h2>CV</h2>
+        <p>Hoja de vida profesional</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
